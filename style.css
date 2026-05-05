@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Space+Grotesk:wght@300..700&family=Syne:wght@400..800&display=swap');
+
+body{
+    font-family: "Outfit", sans-serif;
+    font-size: 1rem;
+}
+
+header {
+    background-color: #8E2424;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem 1.5rem;
+}
+
+.logo__container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo__imagem {
+    width: 50px;
+}
+
+.logo__titulo {
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 800;
+    text-shadow: 4px 4px 4px #00000066;
+}
+
+nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.menu__link {
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    line-height: 150%;
+    text-decoration: none;
+    font-family: "Syne", sans-serif;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px #00000066;
+}
+
+.menu__link:hover {
+    text-shadow: none;
+    color: #FFBB88;
+}
+
+.botoes__container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.botoes {
+    text-decoration: none;
+    display: block;
+    font-family: "Syne", sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    line-height: 150%;
+    padding: 0.5rem 0.8rem;
+    color: #FFFFFF;
+}
+
+.cadastrar {
+    background-color: #FFFFFF;
+    color: #000000;
+    border-radius: 0.5rem;
+    box-shadow: 2px 2px 4px #00000066;
+}
+
+.cadastrar:hover{
+    box-shadow: none;
+    background-color: #FFCCCC;
+    color: #8E2424;
+}
+
+.cadastrar:active {
+    background-color: #FFBB88;
+}
+
+.entrar:hover {
+    box-shadow: none;
+    color: #FFDDDD;
+}
+
+/* Main - Seção Introdução */
+.introducao {
+    padding: 3rem 6rem;
+}
+
+.introducao__imagem {
+    width: 100px;
+    float: left;
+    clear: both;
+    margin: 3rem 3rem 2rem 5rem;
+}
+
+.introducao__container {
+    width: 60%;
+    margin-left: 20%;
+    text-align: center;
+}
+
+.introducao__tag {
+    display: block;
+    color: #8E2424;
+    line-height: 150%;
+    margin: 1.5rem;
+    margin-left: 2rem;
+}
+
+.introducao__titulo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #101828;
+    line-height: 150%;
+    margin: 1rem;
+    margin-left: 2rem;
+}
+
+.introducao__paragrafo {
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: #667085;
+    line-height: 150%;
+    margin: 0 6rem;
+}
+
+/* Main - Seção Métricas */
+.metricas {
+    padding: 2rem 3rem;
+    color: #667085;
+}
+
+.metricas__lista {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    justify-content: space-evenly;
+}
+
+.metricas__item {
+    width: 20%;
+}
+
+.item__valor {
+    color: #8E2424;
+    font-size: 2rem;
+    line-height: 150%;
+    font-weight: 800;
+}
+
+.item__titulo {
+    color: #101828;
+    font-size: 1.1rem;
+    line-height: 150%;
+    font-weight: 700;
+}
+
+.item__texto {
+    font-size: 1rem;
+    line-height: 150%;
+    margin-top: 0.5rem;
+}
+
+/* Main - Seção Colégio */
+.colegio {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+    padding: 4rem 3rem;
+}
+
+.colegio__tag {
+    background-color: #FFAAAA99;
+    color: #8E2424;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 150%;
+    padding: 0.25rem 1rem;
+    border-radius: 30px;
+}
+
+.colegio__imagem {
+    display: block;
+}
+
+.colegio__video {
+    display: block;
+    width: 70%;
+}
+
+/* Main - Seção Mapa */
+.mapa {
+    padding: 3rem 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.mapa__titulo {
+    color: #101828;
+    font-size: 1.2rem;
+    line-height: 150%;
+    font-weight: 700;
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.mapa__frame {
+    display: block;
+    width: 75%;
+    height: 300px;
+}
+
+/* Main - Seção Depoimentos */
